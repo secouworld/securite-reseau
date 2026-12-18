@@ -7,6 +7,10 @@
 ## Description
 Outils défensifs et documentation pour la sécurité et les réseaux.
 
+## Guide disponible
+
+[Premiers gestes de sécurité numérique](docs/HYGIENE-NUMERIQUE.md) : comptes, sauvegardes, mises à jour et réaction à un incident.
+
 ## Domaines / Métiers / Consoles concernés
 - Réseaux
 - hygiène numérique et administration défensive
@@ -21,7 +25,7 @@ Outils défensifs et documentation pour la sécurité et les réseaux.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide d'hygiène numérique disponible; les outils restent prévus.
 
 ## Classement et suivi
 
@@ -43,5 +47,5 @@ Outils défensifs et documentation pour la sécurité et les réseaux.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le guide ci-dessus est disponible; les outils listés restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
